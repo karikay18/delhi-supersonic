@@ -33,7 +33,7 @@ New pilots get a 12-step lesson, in English and Hinglish, that ends with "READY 
 ## How it works
 
 - `src/physics.js`: 6-degree-of-freedom flight model at 120 Hz, with fly-by-wire
-- `src/plan.js`: the hand-written plan of Delhi: districts, roads, parks and the Yamuna
+- `src/plan.js`: the plan of Delhi, written in code: districts, roads, parks and the Yamuna
 - `src/world.js`: ground, buildings, street lights, traffic and trees, streamed around the jet
 - `src/landmarks.js`: 15 landmarks, including Qutub Minar, India Gate, the Red Fort and the Lotus Temple
 - `src/jet.js`: the aircraft, with moving control surfaces, landing gear and nozzles
